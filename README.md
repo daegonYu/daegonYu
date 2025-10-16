@@ -1,3 +1,7 @@
+
+<img src="https://cdn-uploads.huggingface.co/production/uploads/642b0c2fecec03b4464a1d9b/9uN5ypGY-GRGgakLs_s1o.png" width="600">
+
+
 # 👋 Hi, I'm working as a AI Engineer
 
 I am interested in embedding models and LLM
