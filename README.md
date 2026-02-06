@@ -4,12 +4,7 @@
 
 # 👋 Hi, I'm working as a AI Engineer
 
-I am interested in embedding models and LLM
----
-
-## 📝 Study Blog
-
-https://daegonyu.github.io/study_blog/
+I am interested in Retrieval Models
 
 ---
 
@@ -33,9 +28,3 @@ https://daegonyu.github.io/study_blog/
 ![FSDP](https://img.shields.io/badge/FSDP-lightblue)
 
 ---
-
-## 📈 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=daegonYu&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=daegonYu&layout=compact&theme=radical)
-
-
