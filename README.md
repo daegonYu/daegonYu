@@ -6,7 +6,7 @@ I'm an AI Engineer at Sionic AI, working on retrieval models.
 
 My papers have been accepted at **EMNLP 2026** and **EACL**, my Korean retrieval models have **8M+ downloads** on Hugging Face, and I contribute to **sentence-transformers**, **MTEB** and **Instruct.KR**.
 
-[Website](https://daegonyu.github.io) · [Hugging Face](https://huggingface.co/dragonkue) · [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ)
+[Website](https://daegonyu.github.io) · [Hugging Face](https://huggingface.co/dragonkue)
 
 ### 📄 Publications
 
