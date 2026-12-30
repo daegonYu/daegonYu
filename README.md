@@ -11,7 +11,7 @@ My papers have been accepted at **EMNLP 2026** and **EACL 2027**, my Korean retr
 ### 📄 Publications
 
 - **[Is Position Bias in Dense Retrievers Built In—or Learned from Data?](https://arxiv.org/abs/2605.26578)** — EMNLP 2026 Main, equal contribution. Position-balanced training data cuts positional sensitivity by 57–87%.
-- **[NOLLI: A Difficulty-Calibrated Puzzle Benchmark for Diagnosing the English-Korean Performance Gap](https://arxiv.org/abs/2608.04397)** — EACL 2027. I built the generators and scorers for 8 of the 15 puzzle types.
+- **[NOLLI: A Difficulty-Calibrated Puzzle Benchmark for Diagnosing the English-Korean Performance Gap](https://arxiv.org/abs/2608.04397)** — EACL 2027 Main. I built the generators and scorers for 8 of the 15 puzzle types.
 
 ### 🔧 Open source
 
