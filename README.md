@@ -42,5 +42,5 @@ My papers have been accepted at **EMNLP 2026** and **EACL 2027**, my Korean retr
 ![sentence-transformers](https://img.shields.io/badge/sentence--transformers-blue)
 ![FlagEmbedding](https://img.shields.io/badge/FlagEmbedding-green)
 ![Unsloth](https://img.shields.io/badge/Unsloth-purple)
-![LangChain](https://img.shields.io/badge/LangChain-orange)
+![DeepSpeed](https://img.shields.io/badge/DeepSpeed-0A66C2)
 ![FSDP](https://img.shields.io/badge/FSDP-lightblue)
