@@ -1,46 +1,42 @@
-
 <img src="https://cdn-uploads.huggingface.co/production/uploads/642b0c2fecec03b4464a1d9b/9uN5ypGY-GRGgakLs_s1o.png" width="600">
 
+# 👋 Hi, I'm Daegon Yu
 
-# 👋 Hi, I'm working as a AI Engineer
+I'm an AI Engineer at Sionic AI, working on retrieval models.
 
-I am interested in Retrieval Models
+My papers have been accepted at **EMNLP 2026** and **EACL**, my Korean retrieval models have **8M+ downloads** on Hugging Face, and I contribute to **sentence-transformers**, **MTEB** and **Instruct.KR**.
 
----
+[Website](https://daegonyu.github.io) · [Hugging Face](https://huggingface.co/dragonkue) · [Google Scholar](https://scholar.google.com/citations?user=PS_CX0AAAAAJ)
 
-## 🏆 Achievements
+### 📄 Publications
 
-### 🔧 Contributor to [sentence-transformers](https://github.com/huggingface/sentence-transformers)
+- **[Is Position Bias in Dense Retrievers Built In—or Learned from Data?](https://arxiv.org/abs/2605.26578)** — EMNLP 2026 Main, equal contribution. Position-balanced training data cuts positional sensitivity by 57–87%.
+- **[NOLLI: A Difficulty-Calibrated Puzzle Benchmark for Diagnosing the English-Korean Performance Gap](https://arxiv.org/abs/2608.04397)** — EACL. I built the generators and scorers for 8 of the 15 puzzle types.
 
-- **Multi-negative training for `CachedGISTEmbedLoss`** — removed the single-negative limitation so GIST-style losses can train with multiple hard negatives per query, like `MultipleNegativesRankingLoss` — [PR #2946](https://github.com/huggingface/sentence-transformers/pull/2946)
-- **Margin-based false-negative filtering for GIST losses** — added `absolute` / `percentage` margin strategies (inspired by NV-Retriever) that mask out negatives scoring too close to the positive, which stabilizes training at large batch sizes — [PR #3299](https://github.com/huggingface/sentence-transformers/pull/3299)
-- **Embedding cache for `mine_hard_negatives()`** — query/corpus embeddings are cached and reused when the inputs are unchanged, so re-tuning mining parameters no longer re-encodes the whole corpus — [PR #3338](https://github.com/huggingface/sentence-transformers/pull/3338)
+### 🔧 Open source
 
----
+- **[sentence-transformers](https://github.com/huggingface/sentence-transformers)** — extended the cached GIST loss from 1 to n hard negatives per query ([#2946](https://github.com/huggingface/sentence-transformers/pull/2946)), added margin-based filtering of in-batch false negatives ([#3299](https://github.com/huggingface/sentence-transformers/pull/3299)), and cached embeddings for hard negative mining ([#3338](https://github.com/huggingface/sentence-transformers/pull/3338)).
+- **[MTEB](https://github.com/embeddings-benchmark/mteb)** — expanded the Korean benchmark from 6 to 20 tasks, including retrieval from 2 to 9 and the first NLI and clustering tasks ([#4870](https://github.com/embeddings-benchmark/mteb/pull/4870)).
+- **[reranker-simple-benchmark](https://github.com/instructkr/reranker-simple-benchmark)** — a public benchmark for Korean rerankers, built with the [Instruct.KR](https://github.com/instructkr) community. There was no public benchmark for comparing Korean rerankers, so we made one that tests them under the same conditions: 9 datasets, 12,054 queries, 18 models.
 
-## 🤗 Models on Hugging Face
+### 🤗 Models
 
-I publish Korean retrieval models on [huggingface.co/dragonkue](https://huggingface.co/dragonkue), covering the whole retrieval stack — dense bi-encoders for first-stage search, a cross-encoder reranker for second-stage scoring, and a late-interaction model for multi-vector retrieval.
+**comsat-embed** — Korean and Japanese embedding models I develop at Sionic AI, also served as an API · [Tech blog](https://blog.sionic.ai/blog/comsat-embed.html)
+- [sionic-ai/comsat-embed-ko-8b-preview](https://huggingface.co/sionic-ai/comsat-embed-ko-8b-preview) — **1st on MTEB Korean retrieval** (as of Jul 5, 2026)
+- [sionic-ai/comsat-embed-ja-8b-preview](https://huggingface.co/sionic-ai/comsat-embed-ja-8b-preview) — **1st on JMTEB v2 retrieval** (as of Jul 5, 2026)
+- [sionic-ai/comsat-embed-ja-0.3b-preview](https://huggingface.co/sionic-ai/comsat-embed-ja-0.3b-preview) — **1st on JMTEB v2 retrieval** among models up to 4B parameters (as of Jul 5, 2026)
 
-**Dense bi-encoders (embedding)**
-- [dragonkue/BGE-m3-ko](https://huggingface.co/dragonkue/BGE-m3-ko) — Korean-tuned `BAAI/bge-m3`
-- [dragonkue/snowflake-arctic-embed-l-v2.0-ko](https://huggingface.co/dragonkue/snowflake-arctic-embed-l-v2.0-ko) — Korean-tuned `Snowflake/snowflake-arctic-embed-l-v2.0`
-- [dragonkue/multilingual-e5-small-ko-v2](https://huggingface.co/dragonkue/multilingual-e5-small-ko-v2) / [multilingual-e5-small-ko](https://huggingface.co/dragonkue/multilingual-e5-small-ko) — lightweight Korean-tuned `intfloat/multilingual-e5-small` variants (v2 is the newer release)
+**Korean retrieval models** — my open models for each stage of search
+- [dragonkue/BGE-m3-ko](https://huggingface.co/dragonkue/BGE-m3-ko) — embedding, **1st on AutoRAG Korean** (as of Sep 17, 2024)
+- [dragonkue/snowflake-arctic-embed-l-v2.0-ko](https://huggingface.co/dragonkue/snowflake-arctic-embed-l-v2.0-ko) — embedding, **1st on MTEB Korean retrieval** (as of Mar 7, 2025)
+- [dragonkue/multilingual-e5-small-ko-v2](https://huggingface.co/dragonkue/multilingual-e5-small-ko-v2) — 0.1B embedding, **1st on MTEB Korean retrieval** among models up to 278M parameters (as of Jun 10, 2025)
+- [dragonkue/multilingual-e5-small-ko](https://huggingface.co/dragonkue/multilingual-e5-small-ko) — 0.1B embedding, **1st on MTEB Korean retrieval** among models up to 118M parameters (as of May 11, 2025)
+- [dragonkue/bge-reranker-v2-m3-ko](https://huggingface.co/dragonkue/bge-reranker-v2-m3-ko) — reranker, **1st on AutoRAG Korean** (as of Oct 16, 2024)
+- [dragonkue/colbert-ko-0.1b](https://huggingface.co/dragonkue/colbert-ko-0.1b) — late interaction, **1st on AutoRAG Korean** (as of Jan 25, 2026)
 
-**Reranker (cross-encoder)**
-- [dragonkue/bge-reranker-v2-m3-ko](https://huggingface.co/dragonkue/bge-reranker-v2-m3-ko) — Korean-tuned `BAAI/bge-reranker-v2-m3`
+<sub>Ranks are as of each model's upload date, among the models compared in its model card.</sub>
 
-**Late interaction (multi-vector)**
-- [dragonkue/colbert-ko-0.1b](https://huggingface.co/dragonkue/colbert-ko-0.1b) — ColBERT-style model built on `skt/A.X-Encoder-base` with PyLate
-
----
-
-## 🛠️ Skills
-
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-
-### Frameworks & Libraries
+### 🛠️ Frameworks & Libraries
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD54F?logo=huggingface&logoColor=black)
 ![sentence-transformers](https://img.shields.io/badge/sentence--transformers-blue)
@@ -48,5 +44,3 @@ I publish Korean retrieval models on [huggingface.co/dragonkue](https://huggingf
 ![Unsloth](https://img.shields.io/badge/Unsloth-purple)
 ![LangChain](https://img.shields.io/badge/LangChain-orange)
 ![FSDP](https://img.shields.io/badge/FSDP-lightblue)
-
----
