@@ -13,11 +13,12 @@ My papers have been accepted at **EMNLP 2026** and **EACL 2027**, my Korean retr
 - **[Is Position Bias in Dense Retrievers Built In—or Learned from Data?](https://arxiv.org/abs/2605.26578)** — EMNLP 2026 Main, equal contribution. Position-balanced training data cuts positional sensitivity by 57–87%.
 - **[NOLLI: A Difficulty-Calibrated English-Korean Puzzle Benchmark](https://arxiv.org/abs/2608.04397)** — EACL 2027 Main. I built the generators and scorers for 8 of the 15 puzzle types.
 
-### 🔧 Open source
+### 🔧 Open source and community
 
 - **[sentence-transformers](https://github.com/huggingface/sentence-transformers)** — extended the cached GIST loss from 1 to n hard negatives per query ([#2946](https://github.com/huggingface/sentence-transformers/pull/2946)), added margin-based filtering of in-batch false negatives ([#3299](https://github.com/huggingface/sentence-transformers/pull/3299)), and cached embeddings for hard negative mining ([#3338](https://github.com/huggingface/sentence-transformers/pull/3338)).
 - **[MTEB](https://github.com/embeddings-benchmark/mteb)** — expanded the Korean benchmark from 6 to 20 tasks, including retrieval from 2 to 9 and the first NLI and clustering tasks ([#4870](https://github.com/embeddings-benchmark/mteb/pull/4870)).
 - **[reranker-simple-benchmark](https://github.com/instructkr/reranker-simple-benchmark)** — a public benchmark for Korean rerankers, built with the [Instruct.KR](https://github.com/instructkr) community. There was no public benchmark for comparing Korean rerankers, so we made one that tests them under the same conditions: 9 datasets, 12,054 queries, 18 models.
+- **[HAE-RAE Lab](https://github.com/HAE-RAE)** — member of this open Korean NLP research community, where we wrote the NOLLI paper together (EACL 2027 Main).
 
 ### 🤗 Models
 
